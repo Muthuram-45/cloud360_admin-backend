@@ -1,0 +1,8 @@
+.env
+node_modules/
+
+# Common ignores
+*.log
+.DS_Store
+Thumbs.db
+.gitignore
